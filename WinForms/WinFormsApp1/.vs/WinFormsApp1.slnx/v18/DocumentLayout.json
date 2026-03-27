@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|c:\\users\\administrator\\documents\\hhr code\\git\\learning\\winforms\\winformsapp1\\formmodbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|solutionrelative:formmodbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|c:\\users\\administrator\\documents\\hhr code\\git\\learning\\winforms\\winformsapp1\\formmodbus.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|solutionrelative:formmodbus.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|c:\\users\\administrator\\documents\\hhr code\\git\\learning\\winforms\\winformsapp1\\formmodbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A5AA61-D5E2-133F-C6F5-C1FAED315F32}|WinFormsApp1.csproj|solutionrelative:formmodbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormModbus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.cs",
+              "RelativeDocumentMoniker": "FormModbus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.cs",
+              "RelativeToolTip": "FormModbus.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAnwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T07:22:41.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormModbus.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.cs",
+              "RelativeDocumentMoniker": "FormModbus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormModbus.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T07:22:10.327Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormModbus.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.Designer.cs",
+              "RelativeDocumentMoniker": "FormModbus.Designer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\HHR CODE\\git\\learning\\WinForms\\WinFormsApp1\\FormModbus.Designer.cs",
+              "RelativeToolTip": "FormModbus.Designer.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T07:19:58.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
